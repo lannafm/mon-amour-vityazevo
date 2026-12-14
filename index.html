@@ -206,6 +206,12 @@
   @media (max-width: 600px) and (max-height: 760px) { .fan { width: min(100%, 34vh); } .sb__after { display: none; } }
 
   /* ---- сколько стоит: три формата строками, условия рядом --------------------- */
+  .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / 1) 0%, rgb(248 241 237 / .96) 30%, rgb(248 241 237 / .88) 55%, rgb(248 241 237 / .62) 100%), url("assets/bg-zavtrak.webp");
+    background-position: 0 0, 96% 62%; background-size: auto, cover; background-repeat: no-repeat; }
+  @media (max-width: 860px) {
+    .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / .99) 0%, rgb(248 241 237 / .96) 60%, rgb(248 241 237 / .75) 100%), url("assets/bg-zavtrak.webp");
+      background-position: 0 0, 80% 50%; }
+  }
   .price { display: grid; grid-template-columns: .8fr 1.4fr; gap: var(--v-9); align-items: start; }
   .price__head .v-body { color: var(--v-ink-soft); margin-top: var(--v-4); }
   .price__rows li { display: grid; grid-template-columns: 1fr auto; gap: var(--v-2) var(--v-6); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); align-items: start; }
@@ -471,7 +477,7 @@
     </section>
 
     <!-- 4 · ВЫБОР: сколько стоит, три формата -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#f2e7e2" id="ceny" aria-label="Сколько стоит">
+    <section class="ceny v-section" data-v-act="flow" data-v-drift="#f2e7e2" id="ceny" aria-label="Сколько стоит">
       <div class="v-wrap price">
         <div class="price__head" data-v-in data-v-in-self>
           <h2 class="v-display v-display--lg">Сколько стоит</h2>
