@@ -123,7 +123,7 @@
     .hero__card figure { top: auto; bottom: 7vh; box-shadow: 0 18px 36px rgb(74 44 40 / .22); padding: .35rem .35rem .45rem; transform: rotate(-4deg); }
     .hero__card figcaption { display: none; }
     .hero__card figure { display: none; }
-    .hero__chat { --cw: min(58vw, 236px); }
+    .hero__chat { --cw: min(48vw, 200px); }
     .chat { right: 4vw; top: auto; bottom: 4.5vh; transform: rotate(-2.5deg); font-size: .78rem; box-shadow: 0 18px 36px rgb(74 44 40 / .24), var(--v-edge); }
     .chat__msg img { aspect-ratio: 16 / 10; }
     .hero__copy { top: clamp(5.5rem, 11vh, 7rem); bottom: auto; max-width: none; }
@@ -131,14 +131,16 @@
     .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-4); }
     .hero__label { margin-bottom: var(--v-3); }
     .hero__cta { margin-top: var(--v-5); gap: var(--v-2) var(--v-5); }
+    .hero__tel { background: rgb(248 241 237 / .88); border-radius: 999px; padding: 0 .8em; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
   }
   @media (max-width: 600px) and (max-height: 700px) { .hero__card { --w: 22vw; } .hero__card figure { bottom: 4vh; } }
 
   /* ---- повод бывает один раз: строки-определения и поворот ------------------- */
-  .poka { background-image: linear-gradient(to right, rgb(248 241 237 / 1) 0%, rgb(248 241 237 / .95) 34%, rgb(248 241 237 / .78) 58%, rgb(248 241 237 / .3) 100%), url("assets/bg-vypechka.webp");
+  .poka { background-image: linear-gradient(to right, rgb(248 241 237 / 1) 0%, rgb(248 241 237 / .96) 32%, rgb(248 241 237 / .84) 56%, rgb(248 241 237 / .4) 100%), url("assets/bg-vypechka.webp");
     background-position: 0 0, 78% 50%; background-size: auto, cover; background-repeat: no-repeat; }
+  .poka .v-body, .poka__rows p { color: rgb(29 42 34 / .92); }
   @media (max-width: 860px) {
-    .poka { background-image: linear-gradient(to right, rgb(248 241 237 / .98) 0%, rgb(248 241 237 / .93) 62%, rgb(248 241 237 / .55) 100%), url("assets/bg-vypechka.webp");
+    .poka { background-image: linear-gradient(to right, rgb(248 241 237 / .99) 0%, rgb(248 241 237 / .95) 58%, rgb(248 241 237 / .72) 100%), url("assets/bg-vypechka.webp");
       background-position: 0 0, 78% 50%; }
   }
   .poka__head { max-width: 58rem; margin-bottom: var(--v-7); }
@@ -197,7 +199,7 @@
     .sb__head .v-display { font-size: var(--v-t-xl); }
     .fan { grid-column: 1; grid-row: 2; width: min(100%, 40vh); aspect-ratio: 4 / 3; align-self: start; }
     .fan__card { bottom: 0; }
-    .fan__card--1 { --a1: -6deg; --tx: -24%; } .fan__card--3 { --a1: 6deg; --tx: 24%; }
+    .fan__card--1 { --a1: -5deg; --tx: -20%; } .fan__card--3 { --a1: 5deg; --tx: 20%; }
     .fan__card figcaption { display: none; }
     .fan__legend { display: none; }
     .sb__rep { grid-row: 3; align-self: start; min-height: 9rem; }
@@ -209,11 +211,21 @@
   @media (max-width: 600px) and (max-height: 760px) { .fan { width: min(100%, 34vh); } .sb__after { display: none; } }
 
   /* ---- сколько стоит: три формата строками, условия рядом --------------------- */
-  .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / 1) 0%, rgb(248 241 237 / .96) 30%, rgb(248 241 237 / .88) 55%, rgb(248 241 237 / .62) 100%), url("assets/bg-zavtrak.webp");
+  .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / 1) 0%, rgb(248 241 237 / .97) 28%, rgb(248 241 237 / .92) 52%, rgb(248 241 237 / .68) 100%), url("assets/bg-zavtrak.webp");
     background-position: 0 0, 96% 62%; background-size: auto, cover; background-repeat: no-repeat; }
+  .ceny .price__terms span, .ceny .price__rows p { color: rgb(29 42 34 / .92); }
+  .ceny-menu { margin-top: var(--v-6); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .ceny-menu .v-label { display: block; color: var(--v-accent); margin-bottom: var(--v-3); }
+  .ceny-menu ul { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-2) var(--v-8); }
+  .ceny-menu li { display: flex; align-items: baseline; gap: var(--v-3); font-size: var(--v-t-sm); }
+  .ceny-menu li i { font-style: normal; color: var(--v-ink); }
+  .ceny-menu li i::after { content: ""; }
+  .ceny-menu .dots { flex: 1; border-bottom: 1px dotted var(--v-hair-strong); transform: translateY(-.25em); }
+  .ceny-menu .sum { font-family: var(--v-font-display); color: var(--v-ink); white-space: nowrap; }
   @media (max-width: 860px) {
-    .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / .99) 0%, rgb(248 241 237 / .96) 60%, rgb(248 241 237 / .75) 100%), url("assets/bg-zavtrak.webp");
-      background-position: 0 0, 80% 50%; }
+    .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / .99) 0%, rgb(248 241 237 / .97) 55%, rgb(248 241 237 / .8) 100%), url("assets/bg-zavtrak.webp");
+      background-position: 0 0, 85% 60%; }
+    .ceny-menu ul { grid-template-columns: 1fr; }
   }
   .price { display: grid; grid-template-columns: .8fr 1.4fr; gap: var(--v-9); align-items: start; }
   .price__head .v-body { color: var(--v-ink-soft); margin-top: var(--v-4); }
@@ -248,7 +260,7 @@
   .kc__rep h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.12; letter-spacing: 0; margin-bottom: var(--v-3); text-wrap: balance; }
   .kc__rep p { color: var(--v-ink); opacity: .9; max-width: 42ch; text-wrap: pretty; }
   .clock { position: relative; justify-self: start; align-self: center; margin: -20vh 0 0 -15.5vw; width: min(100%, 33vh, 300px); aspect-ratio: 1 / 1; border-radius: 50%;
-    background: rgb(248 241 237 / .55); box-shadow: inset 0 0 0 2px var(--v-hair-strong), var(--v-e2); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+    background: rgb(248 241 237 / .78); box-shadow: inset 0 0 0 2px var(--v-hair-strong), var(--v-e2); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
   .clock__tick { position: absolute; left: 50%; top: 4%; width: 2px; height: 5%; margin-left: -1px; background: var(--v-hair-strong); transform-origin: 50% 920%; transform: rotate(var(--deg)); }
   .clock__tick--big { background: var(--v-ink); height: 7%; transform-origin: 50% 657%; }
   .clock__mark { position: absolute; inset: 0; transform: rotate(var(--deg)); pointer-events: none; }
@@ -320,18 +332,28 @@
   .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
   .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
   .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
-  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-size: var(--v-t-xl); line-height: 1.3; }
+  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-size: clamp(1.2rem, .9rem + .8vw, 1.6rem); line-height: 1.35; }
   .reviews__text { text-wrap: pretty; }
   .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
   .reviews__meta b { color: var(--v-ink); font-weight: 500; }
   .reviews__fact { margin-top: var(--v-7); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  /* реальные торты на заказ из галереи заведения */
+  .torty { margin-top: var(--v-7); }
+  .torty .v-label { display: block; color: var(--v-accent); margin-bottom: var(--v-3); }
+  .torty ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--v-5); }
+  .torty figure { border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1), var(--v-edge); }
+  .torty img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+  .torty figcaption { padding: var(--v-2) var(--v-3) var(--v-3); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  @media (max-width: 860px) { .torty ul { grid-template-columns: 1fr 1fr 1fr; gap: var(--v-3); } .torty figcaption { font-size: .95rem; } }
   @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } }
 
   /* ---- финал: одно сообщение ----------------------------------------------------- */
   .close { position: relative; overflow: hidden;
     background: radial-gradient(60rem 40rem at calc(var(--v-mx, .5) * 100%) calc(var(--v-my, .5) * 100%), rgb(47 107 77 / .12), transparent 60%),
-      linear-gradient(to bottom, rgb(248 241 237 / .9) 0%, rgb(248 241 237 / .82) 50%, rgb(248 241 237 / .62) 100%),
+      linear-gradient(to bottom, rgb(248 241 237 / .93) 0%, rgb(248 241 237 / .88) 50%, rgb(248 241 237 / .78) 100%),
       url("assets/bg-croissant.webp") 50% 68% / cover no-repeat; }
+  .close__meta a { color: var(--v-ink); text-decoration: underline; text-underline-offset: .18em; white-space: nowrap; }
+  .close__tel { white-space: nowrap; }
   .close { min-height: 86svh; display: grid; grid-template-rows: 1fr auto; padding: clamp(6rem, 14vh, 9rem) var(--v-gutter) 2.5rem; }
   .close__inner { align-self: center; display: grid; grid-template-columns: 1.25fr .75fr; gap: var(--v-9); align-items: start; padding-bottom: var(--v-9); }
   .close__inner .v-display { margin-bottom: var(--v-5); }
@@ -509,6 +531,17 @@
             <li><b>Цена как на витрине</b><span>Ценник на витрине совпадает с ценой на кассе. После подтверждения заказа сумма не меняется.</span></li>
             <li><b>Печём каждое утро</b><span>Выпечка и торты дня появляются на витрине к открытию в 8:00. К вечеру выбор меньше – лучше приходить до полудня или заказывать заранее.</span></li>
           </ul>
+          <div class="ceny-menu" data-v-in data-v-in-self>
+            <span class="v-label">Цены из меню</span>
+            <ul>
+              <li><i>Капучино 350 мл</i><span class="dots"></span><span class="sum v-nums">250 ₽</span></li>
+              <li><i>Сырники</i><span class="dots"></span><span class="sum v-nums">80 ₽</span></li>
+              <li><i>Творожная запеканка</i><span class="dots"></span><span class="sum v-nums">80 ₽</span></li>
+              <li><i>Борщ</i><span class="dots"></span><span class="sum v-nums">260 ₽</span></li>
+              <li><i>Греческий салат</i><span class="dots"></span><span class="sum v-nums">80 ₽</span></li>
+              <li><i>Блины с ветчиной и сыром</i><span class="dots"></span><span class="sum v-nums">70 ₽</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -605,6 +638,14 @@
           </li>
         </ul>
         <p class="reviews__fact" data-v-in data-v-in-self>Отзывы скопированы с карточки на Яндекс.Картах без правок.</p>
+        <div class="torty" data-v-in data-v-in-self>
+          <span class="v-label">Наши торты</span>
+          <ul>
+            <li><figure><img src="assets/tort-1.webp" alt="Торт со свежими ягодами" width="480" height="480" loading="lazy" decoding="async"><figcaption>Торт со свежими ягодами</figcaption></figure></li>
+            <li><figure><img src="assets/tort-2.webp" alt="Детский торт с фигуркой" width="480" height="480" loading="lazy" decoding="async"><figcaption>Детский торт с фигуркой</figcaption></figure></li>
+            <li><figure><img src="assets/tort-3.webp" alt="Фруктовый торт к празднику" width="480" height="480" loading="lazy" decoding="async"><figcaption>Фруктовый торт к празднику</figcaption></figure></li>
+          </ul>
+        </div>
       </div>
     </section>
 
