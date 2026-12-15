@@ -211,8 +211,8 @@
   @media (max-width: 600px) and (max-height: 760px) { .fan { width: min(100%, 34vh); } .sb__after { display: none; } }
 
   /* ---- сколько стоит: три формата строками, условия рядом --------------------- */
-  .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / 1) 0%, rgb(248 241 237 / .97) 28%, rgb(248 241 237 / .92) 52%, rgb(248 241 237 / .68) 100%), url("assets/bg-zavtrak.webp");
-    background-position: 0 0, 96% 62%; background-size: auto, cover; background-repeat: no-repeat; }
+  .ceny { background-image: linear-gradient(to right, rgb(248 241 237 / 1) 0%, rgb(248 241 237 / .97) 28%, rgb(248 241 237 / .92) 52%, rgb(248 241 237 / .68) 100%), url("assets/zavtrak-tg-bg.webp");
+    background-position: 0 0, 90% 50%; background-size: auto, cover; background-repeat: no-repeat; }
   .ceny .price__terms span, .ceny .price__rows p { color: rgb(29 42 34 / .92); }
   .ceny-menu { margin-top: var(--v-6); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
   .ceny-menu .v-label { display: block; color: var(--v-accent); margin-bottom: var(--v-3); }
@@ -310,7 +310,10 @@
   .ev__facts span { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 50ch; }
   .ev .v-stack .v-display { margin-bottom: var(--v-2); }
   .ev__hint { font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 50ch; }
+  /* видео с веранды в акте событий */
   .ev__hint b { color: var(--v-ink); font-weight: 500; }
+  .ev__video { margin-top: var(--v-5); border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1), var(--v-edge); }
+  .ev__video video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--v-surface); }
   /* вторая точка: фото фасада на Советской, 9 Б */
   .ev__mini { position: absolute; right: var(--v-4); top: var(--v-4); z-index: 2; width: clamp(110px, 10vw, 150px);
     padding: .35rem .35rem .45rem; border-radius: calc(var(--v-radius) - 4px); background: var(--v-surface);
@@ -344,6 +347,8 @@
   .torty figure { border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1), var(--v-edge); }
   .torty img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
   .torty figcaption { padding: var(--v-2) var(--v-3) var(--v-3); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  .ceny .torty { margin-top: var(--v-6); }
+  .ceny .torty .v-label { color: var(--v-accent); }
   @media (max-width: 860px) { .torty ul { grid-template-columns: 1fr 1fr 1fr; gap: var(--v-3); } .torty figcaption { font-size: .95rem; } }
   @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } }
 
@@ -542,6 +547,14 @@
               <li><i>Блины с ветчиной и сыром</i><span class="dots"></span><span class="sum v-nums">70 ₽</span></li>
             </ul>
           </div>
+          <div class="torty" data-v-in data-v-in-self>
+            <span class="v-label">Завтраки из нашего меню</span>
+            <ul>
+              <li><figure><img src="assets/zavtrak-1.webp" alt="Сырники с яйцом пашот и салатом" width="480" height="480" loading="lazy" decoding="async"><figcaption>Сырники с пашот и салатом</figcaption></figure></li>
+              <li><figure><img src="assets/zavtrak-2.webp" alt="Сковородка с гарниром" width="480" height="480" loading="lazy" decoding="async"><figcaption>Горячая сковородка</figcaption></figure></li>
+              <li><figure><img src="assets/zavtrak-3.webp" alt="Яичница с тостами" width="480" height="480" loading="lazy" decoding="async"><figcaption>Яичница с тостами</figcaption></figure></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -607,6 +620,9 @@
             <li><strong>Летняя веранда и кофе с собой</strong><span>Завтраки на веранде с 8:00, кофе to go – если бежите на пляж. Европейская и греческая кухня, есть халяль-выбор.</span></li>
           </ul>
           <p class="ev__hint"><b>Считаем заранее:</b> напишите дату, число гостей и пожелания – ответим меню, ценой и сроками.</p>
+          <div class="ev__video" data-v-in data-v-in-self>
+            <video src="assets/veranda.mp4" poster="assets/video-poster.webp" controls muted loop playsinline preload="metadata" width="1280" height="720"></video>
+          </div>
         </div>
       </div>
     </section>
@@ -641,7 +657,7 @@
         <div class="torty" data-v-in data-v-in-self>
           <span class="v-label">Наши торты</span>
           <ul>
-            <li><figure><img src="assets/tort-1.webp" alt="Торт со свежими ягодами" width="480" height="480" loading="lazy" decoding="async"><figcaption>Торт со свежими ягодами</figcaption></figure></li>
+            <li><figure><img src="assets/tort-1.webp" alt="Торт «Орео» с печеньем" width="480" height="480" loading="lazy" decoding="async"><figcaption>Торт «Орео» с печеньем</figcaption></figure></li>
             <li><figure><img src="assets/tort-2.webp" alt="Детский торт с фигуркой" width="480" height="480" loading="lazy" decoding="async"><figcaption>Детский торт с фигуркой</figcaption></figure></li>
             <li><figure><img src="assets/tort-3.webp" alt="Фруктовый торт к празднику" width="480" height="480" loading="lazy" decoding="async"><figcaption>Фруктовый торт к празднику</figcaption></figure></li>
           </ul>
