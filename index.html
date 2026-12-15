@@ -142,7 +142,7 @@
   /* ---- повод бывает один раз: строки-определения и поворот ------------------- */
   .poka { background-image: linear-gradient(to right, rgb(241 230 216 / 1) 0%, rgb(241 230 216 / .95) 30%, rgb(241 230 216 / .72) 55%, rgb(241 230 216 / .12) 100%), url("assets/bg-vitrina.webp");
     background-position: 0 0, 78% 50%; background-size: auto, cover; background-repeat: no-repeat; }
-  .poka .v-body, .poka__rows p { color: rgb(51 36 26 / .92); }
+  .poka .v-body { color: rgb(51 36 26 / .92); }
   @media (max-width: 860px) {
     .poka { background-image: linear-gradient(to right, rgb(241 230 216 / .99) 0%, rgb(241 230 216 / .93) 52%, rgb(241 230 216 / .55) 100%), url("assets/bg-vitrina.webp");
       background-position: 0 0, 78% 50%; }
@@ -152,7 +152,7 @@
   .poka__rows li { display: grid; grid-template-columns: minmax(14rem, .8fr) 1.6fr; gap: var(--v-2) var(--v-8); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); align-items: start; }
   .poka__rows li:last-child { border-bottom: 1px solid var(--v-hair); }
   .poka__rows h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.12; letter-spacing: 0; text-wrap: balance; }
-  .poka__rows p { color: var(--v-ink-soft); max-width: 58ch; text-wrap: pretty; }
+  .poka__rows p { color: var(--v-ink); font-size: calc(var(--v-t-base) + .15rem); font-weight: 500; max-width: 58ch; text-wrap: pretty; }
   .turn { margin-top: var(--v-7); display: grid; grid-template-columns: minmax(14rem, .8fr) 1.6fr; gap: var(--v-2) var(--v-8); align-items: start;
     padding: var(--v-5) 0 0; }
   .turn .v-label { color: var(--v-accent); padding-top: .4em; }
@@ -161,6 +161,7 @@
   @media (max-width: 860px) {
     .poka__rows li, .turn { grid-template-columns: 1fr; gap: var(--v-2); }
     .poka__rows h3 { font-size: var(--v-t-lg); }
+    .poka__rows p { font-size: 1.05rem; }
     .turn { padding: var(--v-4) 0 0; }
     .turn__text { font-size: var(--v-t-lg); }
   }
@@ -423,7 +424,7 @@
   }
   /* телефон: текст не мельче 15 px (--v-t-sm на 390 px = 14 px); блок в конце, чтобы не перебивался правилами компонентов */
   @media (max-width: 860px) {
-    .hero__tel, .poka__rows p, .sb__rep p, .sb__hint, .price__rows p, .price__terms li, .kc__rep p, .ev__facts span, .ev__hint, .ev__fig figcaption,
+    .hero__tel, .sb__rep p, .sb__hint, .price__rows p, .price__terms li, .kc__rep p, .ev__facts span, .ev__hint, .ev__fig figcaption,
     .reviews__meta, .reviews__rating, .reviews__fact, .close__hint, .close__meta, .foot, .hero__card figcaption { font-size: .95rem; }
     .bar .v-btn { font-size: .95rem; }
     .v-label, .sb__step, .close__meta b, .price__rows .sum small { font-size: .95rem; }
