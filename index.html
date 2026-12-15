@@ -337,9 +337,34 @@
   .greece__facts strong { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); letter-spacing: 0; line-height: 1.15; }
   .greece__facts span { font-size: var(--v-t-sm); max-width: 52ch; }
   .greece .v-label { color: var(--v-accent); }
+  .greece__fig { margin-top: var(--v-6); max-width: 26rem; }
+  .greece__fig figure { border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1), var(--v-edge); }
+  .greece__fig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .greece__fig figcaption { padding: var(--v-2) var(--v-3) var(--v-3); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
   @media (max-width: 860px) {
     .greece { background-image: linear-gradient(to right, rgb(241 230 216 / .99) 0%, rgb(241 230 216 / .96) 55%, rgb(241 230 216 / .7) 100%), url("assets/greece.webp");
       background-position: 0 0, 85% 50%; }
+  }
+
+  /* ---- ручная лепка: пельмени и вареники -------------------------------------- */
+  .lepelka { background-image: linear-gradient(to right, rgb(241 230 216 / 1) 0%, rgb(241 230 216 / .96) 30%, rgb(241 230 216 / .85) 55%, rgb(241 230 216 / .3) 100%), url("assets/bg-testo.webp");
+    background-position: 0 0, 82% 50%; background-size: auto, cover; background-repeat: no-repeat; }
+  .lepelka .v-body { color: rgb(51 36 26 / .92); }
+  .lepelka .v-label { color: var(--v-accent); }
+  .lepelka__facts { margin-top: var(--v-6); max-width: 44rem; }
+  .lepelka__facts li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
+  .lepelka__facts li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .lepelka__facts strong { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); letter-spacing: 0; line-height: 1.15; }
+  .lepelka__facts span { font-size: var(--v-t-sm); color: rgb(51 36 26 / .92); max-width: 52ch; }
+  .lepelka__figs { margin-top: var(--v-6); display: grid; grid-template-columns: repeat(2, minmax(0, 15rem)); gap: var(--v-5); }
+  .lepelka__figs figure { border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1), var(--v-edge); }
+  .lepelka__figs img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+  .lepelka__figs figcaption { padding: var(--v-2) var(--v-3) var(--v-3); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  @media (max-width: 860px) {
+    .lepelka { background-image: linear-gradient(to right, rgb(241 230 216 / .99) 0%, rgb(241 230 216 / .96) 55%, rgb(241 230 216 / .72) 100%), url("assets/bg-testo.webp");
+      background-position: 0 0, 80% 50%; }
+    .lepelka__figs { grid-template-columns: 1fr 1fr; gap: var(--v-3); }
+    .lepelka__figs figcaption { font-size: .95rem; }
   }
 
   /* ---- отзывы с Яндекс.Карт: слоты под настоящие ------------------------------- */
@@ -660,6 +685,32 @@
           <li><strong>Трубочки Попандопулос</strong><span>Хрустящие вафельные трубочки с начинкой – их знают все, кто бывал в Греции. Привозим для вас.</span></li>
           <li><strong>Конфеты ручной работы и кофе из Греции</strong><span>Натуральные конфеты на мёде и орехах и настоящий греческий кофе – берите с собой или в подарок.</span></li>
         </ul>
+        <div class="greece__fig" data-v-in data-v-in-self>
+          <figure>
+            <img src="assets/vitrina-konfet.webp" alt="Витрина с греческими сладостями в кулинарии «Мон Амур»" width="900" height="675" loading="lazy" decoding="async">
+            <figcaption>Так выглядит витрина с греческими сладостями в нашей кулинарии</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6в · РУЧНАЯ ЛЕПКА -->
+    <section class="lepelka v-section" data-v-act="flow" data-v-drift="#e7d6c2" id="lepelka" aria-label="Продукция ручной лепки">
+      <div class="v-wrap">
+        <div data-v-in data-v-in-self>
+          <span class="v-label">Лепим руками каждый день</span>
+          <h2 class="v-display v-display--md">Продукция ручной лепки</h2>
+          <p class="v-body">Пельмени и вареники лепим вручную, как дома: настоящее тесто, щедрая начинка, без полуфабрикатов.</p>
+        </div>
+        <ul class="lepelka__facts" data-v-in data-v-stagger="70">
+          <li><strong>Пельмени свино-говяжьи</strong><span>Ручная лепка, много начинки. Пакеты разного веса – на один ужин или впрок.</span></li>
+          <li><strong>Вареники и хинкали</strong><span>Вареники с картошкой и не только, хинкали с сочной начинкой – из отзывов гостей наши сильные позиции.</span></li>
+          <li><strong>В морозилке обеих кулинарий</strong><span>Черноморская, 120 и Советская, 9 Б – берите свежезамороженное домой, варите за 10 минут.</span></li>
+        </ul>
+        <div class="lepelka__figs" data-v-in data-v-in-self>
+          <figure><img src="assets/lepelka-1.webp" alt="Пельмени «Мон Амур» ручной лепки в упаковке" width="700" height="933" loading="lazy" decoding="async"><figcaption>Пельмени «Мон Амур» ручной лепки</figcaption></figure>
+          <figure><img src="assets/lepelka-2.webp" alt="Замороженная продукция ручной лепки в кулинарии" width="700" height="933" loading="lazy" decoding="async"><figcaption>Выбор в морозилке кулинарии</figcaption></figure>
+        </div>
       </div>
     </section>
 
