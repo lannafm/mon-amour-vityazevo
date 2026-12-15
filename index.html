@@ -154,11 +154,14 @@
   .poka__rows h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.12; letter-spacing: 0; text-wrap: balance; }
   .poka__rows p { color: var(--v-ink-soft); max-width: 58ch; text-wrap: pretty; }
   .turn { margin-top: var(--v-7); display: grid; grid-template-columns: minmax(14rem, .8fr) 1.6fr; gap: var(--v-2) var(--v-8); align-items: start;
-    padding: var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1), var(--v-edge); }
+    padding: var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1), var(--v-edge);
+    background-image: linear-gradient(to right, rgb(255 250 244 / .97) 0%, rgb(255 250 244 / .94) 52%, rgb(255 250 244 / .6) 100%), url("assets/turn-cake.webp");
+    background-size: auto, cover; background-position: 0 0, 86% 50%; background-repeat: no-repeat; }
   .turn .v-label { color: var(--v-accent); padding-top: .4em; }
   .turn__text { font-family: var(--v-font-display); font-size: var(--v-t-xl); line-height: 1.25; letter-spacing: 0; text-wrap: pretty; max-width: 32ch; }
   @media (max-width: 860px) {
     .poka__rows li, .turn { grid-template-columns: 1fr; gap: var(--v-2); }
+    .turn { padding: var(--v-5); background-image: linear-gradient(to right, rgb(255 250 244 / .98) 0%, rgb(255 250 244 / .95) 62%, rgb(255 250 244 / .78) 100%), url("assets/turn-cake.webp"); background-position: 0 0, 80% 50%; }
     .poka__rows h3 { font-size: var(--v-t-lg); }
     .turn { padding: var(--v-5); }
     .turn__text { font-size: var(--v-t-lg); }
@@ -654,9 +657,9 @@
     <section class="v-section" data-v-act="flow" data-v-drift="#e7d6c2" id="sobytiya" aria-label="Праздники и веранда">
       <div class="v-wrap ev">
         <figure class="ev__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.46" data-v-tilt="4">
-          <img src="assets/wedding.webp" alt="Летняя веранда кулинарии «Мон Амур» в Витязево" width="1200" height="1600" loading="lazy" decoding="async">
-          <span class="ev__mini"><img src="assets/fasad-sov.webp" alt="Фасад кондитерской «Мон Амур» на Советской, 9 Б" width="900" height="675" loading="lazy" decoding="async"><i><b>Вторая точка</b>Советская, 9 Б</i></span>
-          <figcaption>Летняя веранда на Черноморской: завтраки и кофе на свежем воздухе</figcaption>
+          <img src="assets/interior-1.webp" alt="Интерьер кулинарии «Мон Амур»: светлый зал с диванами" width="1200" height="800" loading="lazy" decoding="async">
+          <span class="ev__mini"><img src="assets/interior-2.webp" alt="Интерьер кулинарии «Мон Амур»: зал с камином и креслами" width="900" height="675" loading="lazy" decoding="async"><i><b>Наш зал</b>тепло и место для всех</i></span>
+          <figcaption>Интерьер кулинарии на Черноморской: застолья и семейные праздники</figcaption>
         </figure>
         <div class="v-stack" data-v-in data-v-stagger="70">
           <h2 class="v-display v-display--md">Праздники, веранда и большие застолья</h2>
